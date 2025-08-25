@@ -4,7 +4,6 @@
 
 <img width="1920" height="1080" alt="표지" src="https://github.com/user-attachments/assets/435be5c3-58a6-414b-bc8b-60cc975ab6a5" />
 
-—
 
 ## 📑 목차
 1. [서비스 소개](#서비스-소개)  
@@ -14,14 +13,14 @@
 5. [데모](#데모)  
 6. [팀원 소개](#팀원-소개)  
 
-—
+
 
 ## 🌍 서비스 소개
 **구석구석**은 예비 창업자를 대상으로 **지역 기반 상권 분석**을 제공하는 서비스입니다.  
 정성적 데이터(커뮤니티, SNS 키워드)와 정량적 데이터(인구·소득·거래량)를 통합하여,  
 창업 준비 단계에서의 **입지 선정과 사업 타당성 판단**을 돕습니다.  
 
-—
+
 
 ## 💡 기획 배경
 <img width="1921" height="1080" alt="문제 정의" src="https://github.com/user-attachments/assets/9c8db571-c457-4847-a1a4-a16ae4fa905b" />
@@ -34,7 +33,6 @@
   - 타당성 판단  
   - 입지 선정  
 
-—
 
 ## 🔥 주요 기능
 <img width="1921" height="1080" alt="내지 24" src="https://github.com/user-attachments/assets/bb1a01da-79cb-4ca0-a5d4-2115e1a1da84" />
@@ -52,7 +50,6 @@
 4. **주민 소득 수준**  
    - 주변 지자체 평균 소득 비교  
 
-—
 
 ## 🛠 기술 스택
 
@@ -69,12 +66,10 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-—
 
 ## 🎥 데모
 [![Demo Video](https://img.youtube.com/vi/2QkXmxZHl5o/0.jpg)](https://www.youtube.com/watch?v=2QkXmxZHl5o)
 
-—
 
 ## 👨‍👩‍👧‍👦 팀원 소개
 
